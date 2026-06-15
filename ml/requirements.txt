@@ -1,0 +1,11 @@
+# New (from-zero) ML pipeline only. No MLflow / Postgres — the old pipeline was removed.
+# EDA + base + features (current step) need just the first block.
+duckdb>=1.5,<1.6      # pin matters: 1.5.3 SELECT * EXCLUDE bug — see HANDOFF §5
+pandas>=2.1
+numpy>=1.26
+matplotlib>=3.8
+pyarrow>=14
+# Modeling step (train.py / evaluate.py — not written yet, see HANDOFF §9):
+scikit-learn>=1.4
+lightgbm>=4.3
+xgboost>=2.0

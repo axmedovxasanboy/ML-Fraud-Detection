@@ -1,0 +1,81 @@
+# ───────────────────────── Python ─────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# virtual environments (there are nested ones: ./.fraud_venv and ml-nvidia/.fraud_venv)
+.fraud_venv/
+**/.fraud_venv/
+.venv/
+venv/
+env/
+ENV/
+
+# ───────────────────────── Node / frontend ─────────────────────────
+node_modules/
+**/node_modules/
+frontend/dist/
+dist/
+build/
+.cache/
+*.local
+
+# ───────────────────────── IDE / OS / tooling ─────────────────────────
+.idea/
+.vscode/
+.claude/
+.DS_Store
+Thumbs.db
+
+# ───────────────────────── Large data / datasets / DBs / model artefacts ──────────
+# (~39 GB of data lives in this folder; it is kept LOCAL, never pushed.
+#  Trained models are hosted separately at github.com/axmedovxasanboy/ml-fraud-models)
+output/
+**/data/
+ml/models/
+ml-nvidia/models/
+
+*.csv
+*.tsv
+*.parquet
+*.duckdb
+*.duckdb.wal
+*.db
+*.db-shm
+*.db-wal
+*.db-journal
+*.sqlite
+*.sqlite3
+*.joblib
+*.pkl
+*.pickle
+*.feather
+*.arrow
+*.npy
+*.npz
+*.h5
+*.hdf5
+*.zip
+*.tar
+*.tar.gz
+*.gz
+
+# …but DO keep the small result tables / figures that document the project
+!ml-nvidia/btec_figures/metrics_table.csv
+!ml/btec_figures/metrics_table.csv
+!ml-nvidia/eda_outputs/*.csv
+
+# ───────────────────────── Logs / temp ─────────────────────────
+*.log
+*.tmp
+*.bak
+*.swp
+
+# ───────────────────────── Personal / academic / scratch docs ─────────────────────────
+# Thesis documents and AI-session handoff notes are not part of the codebase.
+*.docx
+**/HANDOFF.md
+**/LOCAL_CLAUDE_HANDOFF.md

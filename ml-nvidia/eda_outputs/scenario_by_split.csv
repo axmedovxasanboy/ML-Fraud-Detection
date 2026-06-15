@@ -1,0 +1,11 @@
+fraud_scenario,train,val,test,total
+microloan_cashout,270135.0,30539.0,60100.0,360774
+smurfing,139773.0,16138.0,30327.0,186238
+pensioner_trap,135208.0,15127.0,30055.0,180390
+social_engineering,25790.0,2970.0,5592.0,34352
+account_takeover,2857.0,383.0,665.0,3905
+remote_access,2660.0,299.0,574.0,3533
+telegram_scam,2385.0,259.0,521.0,3165
+salami_attack,1208.0,104.0,260.0,1572
+holiday_shell,1000.0,0.0,0.0,1000
+rapid_funneling,717.0,63.0,147.0,927

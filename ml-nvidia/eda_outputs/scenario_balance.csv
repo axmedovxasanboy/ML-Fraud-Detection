@@ -1,0 +1,11 @@
+scenario,n,pct_of_fraud
+microloan_cashout,360780,46.5
+smurfing,186238,24.0
+pensioner_trap,180390,23.25
+social_engineering,34352,4.43
+account_takeover,3951,0.51
+remote_access,3533,0.46
+telegram_scam,3165,0.41
+salami_attack,1572,0.2
+holiday_shell,1000,0.13
+rapid_funneling,927,0.12
